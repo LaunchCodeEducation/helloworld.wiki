@@ -2,7 +2,7 @@ This wiki is meant to contain various content related to LaunchCode's [Hello, Wo
 
 Class # | helloworld Chapters | Topics | Learning Objectives
 --------|--------------------|--------|---------------------
-1 | 1 | Introduction, code, programming languages, alogorithms | [Chapter 1](Chapter-1-Learning-Objectives)
+1 | 1 | Introduction, code, programming languages, algorithms | [Chapter 1](Chapter-1-Learning-Objectives)
 2 | 2 |  | [Chapter 2](Chapter-2-Learning-Objectives)
 3 | 3 |  | [Chapter 3](Chapter-3-Learning-Objectives)
 4 | 4 |  | [Chapter 4](Chapter-4-Learning-Objectives)
