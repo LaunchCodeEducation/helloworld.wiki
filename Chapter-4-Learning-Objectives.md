@@ -7,3 +7,4 @@
 * Explain what a loop body is
 * Explain what a terminating condition of a loop is
 * Explain what a control flow/flow of execution is
+* Practice using good variable names
