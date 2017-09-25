@@ -2,4 +2,5 @@
 
 * Describe a conditional statement
 * Write a conditional using an `if` `else` block
+* Explain what a nested conditional is
 * Write a nested conditional
